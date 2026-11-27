@@ -1,0 +1,307 @@
+(footprint "Osram_BPW34S-SMD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "PhotoDiode, plastic SMD DIL, 4.5x4mm, area: 2.65x2.65mm, https://dammedia.osram.info/media/resource/hires/osram-dam-5488319/BPW%2034%20S_EN.pdf")
+	(tags "PhotoDiode plastic SMD DIL")
+	(property "Reference" "REF**"
+		(at 0.01 -3.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1b79e350-0257-44d8-a34c-9e96c297d481")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Osram_BPW34S-SMD"
+		(at 0 3.17 0)
+		(layer "F.Fab")
+		(uuid "a6cb144a-8c52-41c5-aaa2-ccd6eb9e2842")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d01a00e0-0640-491a-b622-2b0a30d01f1a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b8f3a3d-6ac7-4d52-acb0-47b2c9581965")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.8 -1.325)
+		(end 0.85 1.325)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "6ce4c3a0-e3d7-48a2-99e4-fc3daf901155")
+	)
+	(fp_line
+		(start -4 -2.25)
+		(end -4 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6ce6def6-e5d6-497a-b57b-ed58499a932d")
+	)
+	(fp_line
+		(start -4 -2.25)
+		(end 4 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "723433a1-5474-4fbc-a2b9-c8078569e559")
+	)
+	(fp_line
+		(start 4 2.25)
+		(end -4 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4ea274ac-c9d4-492d-8133-b6068cc881e8")
+	)
+	(fp_line
+		(start 4 2.25)
+		(end 4 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4295f1c2-ec6d-460c-a534-c2c13d7d565b")
+	)
+	(fp_line
+		(start -2.25 -1)
+		(end -2.25 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d3762969-1874-4356-b2dc-6685db12340b")
+	)
+	(fp_line
+		(start -2.25 -1)
+		(end -1.25 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4154c22f-7d24-4a96-afad-ab1d3e587b10")
+	)
+	(fp_line
+		(start -1.27 0.64)
+		(end 1.27 0.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f9bc0e5f-842c-4fc4-8dc3-b84bae5cf08a")
+	)
+	(fp_line
+		(start -1.25 -2)
+		(end 2.25 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "edec6202-0f1d-48b3-97f8-be99e3557a3c")
+	)
+	(fp_line
+		(start -0.31 0)
+		(end -0.31 1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e17f4983-5fb7-4fa6-b155-dfb4056275ef")
+	)
+	(fp_line
+		(start -0.31 0.64)
+		(end 0.33 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "541eae04-a77a-4c11-80f5-070620d0310d")
+	)
+	(fp_line
+		(start -0.05 -0.38)
+		(end -0.05 -0.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "830f9c6a-71b9-4c55-9d31-ff4cea6f1fec")
+	)
+	(fp_line
+		(start -0.05 -0.38)
+		(end 0.2 -0.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "68fa0f35-1c43-4d18-b3c4-d4e39e485510")
+	)
+	(fp_line
+		(start 0.33 0)
+		(end 0.33 1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b308c16b-6808-4cdb-b738-4a50f5788a18")
+	)
+	(fp_line
+		(start 0.33 1.27)
+		(end -0.31 0.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5a54926a-f720-49a3-9a76-b32f98294d79")
+	)
+	(fp_line
+		(start 0.45 -0.38)
+		(end 0.45 -0.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e7881b82-0d4b-4f91-9b36-80333a5ac2d4")
+	)
+	(fp_line
+		(start 0.45 -0.38)
+		(end 0.71 -0.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "da11ea60-c42f-4a6a-9a42-146a6184cd61")
+	)
+	(fp_line
+		(start 0.71 -1.14)
+		(end -0.05 -0.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e888e46-a018-4f36-b2d7-9b601483ac96")
+	)
+	(fp_line
+		(start 1.22 -1.14)
+		(end 0.45 -0.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e7184a7f-d002-47e4-b4e1-24b1a5a79c70")
+	)
+	(fp_line
+		(start 2.25 -2)
+		(end 2.25 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f1e79fdd-54d3-41c7-9865-f2f061236702")
+	)
+	(fp_line
+		(start 2.25 2)
+		(end -2.25 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "075337b8-dd88-4e63-b4f3-21e1b0852e49")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.01 -3.2 0)
+		(layer "F.Fab")
+		(uuid "64a702e6-a5f3-4fe5-8f9b-7b6f98da2968")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -3.05 0 180)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.125)
+		(uuid "c2244c52-e119-489b-a5f9-fbefc16c4338")
+	)
+	(pad "2" smd roundrect
+		(at 3.05 0 180)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.125)
+		(uuid "9e7cdd4e-575a-43db-9b63-a36ff2d7f8fb")
+	)
+	(embedded_fonts no)
+	(model "/home/fynn/projects/LovelyLittleLibary/3D/SENSOR-SMD_L4.4-W3.9.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,175 @@
+(footprint "VEMD5080X01"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -6.1 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "663b2a85-10b7-44e7-ace4-ffe2dd1d570a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "VEMD5080X01"
+		(at 0.27 0.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2fdf731-364f-468e-8498-d3c8456af786")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f97653c-98b9-48e3-b46e-b08c3a919b3c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d226d44-4e1c-4755-bb1a-e51533607501")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2 -1.37)
+		(end -2 1.37)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "da4a1ef8-56f9-4c01-82f8-434176288e8d")
+	)
+	(fp_line
+		(start -0.27 -2.5)
+		(end 0.27 -2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "361d1ac7-c16f-42d1-884a-9913a69e87ef")
+	)
+	(fp_line
+		(start -0.27 2.5)
+		(end 0.27 2.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "537fcd6c-9027-4da1-bcc6-41d1d00b250a")
+	)
+	(fp_line
+		(start 2 -1.37)
+		(end 2 1.37)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "19229c50-e91c-4a93-bad9-7ab2e3a8ce09")
+	)
+	(fp_poly
+		(pts
+			(xy -2.9211 2.7939) (xy -2.8907 2.6609) (xy -2.8056 2.5542) (xy -2.6827 2.495) (xy -2.5462 2.495)
+			(xy -2.4233 2.5542) (xy -2.3382 2.6609) (xy -2.3078 2.7939) (xy -2.3382 2.927) (xy -2.4233 3.0337)
+			(xy -2.5462 3.0929) (xy -2.6827 3.0929) (xy -2.8056 3.0337) (xy -2.8907 2.927)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "6864a2a2-c14d-4b20-a5ec-aac223cd02fd")
+	)
+	(fp_circle
+		(center -2 2.5)
+		(end -1.97 2.5)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "71877dae-a629-4e8a-bf6c-d460d522fc79")
+	)
+	(fp_text user "Unfinisehde"
+		(at -4.5 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c2dcbd22-f8f4-4ffb-8bdb-ce7032eef49e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "2" smd rect
+		(at 1.27 2.1 180)
+		(size 1.55 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cfc155ab-9f2a-4dd0-b3b8-f570bda05d9a")
+	)
+	(pad "3" smd rect
+		(at 1.27 -2.1 180)
+		(size 1.55 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f096b8d2-02db-4e81-8ee5-eea410243709")
+	)
+	(pad "4" smd rect
+		(at -1.27 -2.1 180)
+		(size 1.55 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f8638276-a6d6-4068-86f2-5030b40ca6e8")
+	)
+	(pad "5" smd rect
+		(at 0 0 180)
+		(size 3.1 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3f5af9d9-e405-45b4-8513-d355c79a3ad6")
+	)
+	(pad "DNC" smd rect
+		(at -1.27 2.1 180)
+		(size 1.55 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 0)
+		(uuid "79b8f9f2-cb47-4bc7-991f-dbded930630b")
+	)
+	(embedded_fonts no)
+	(model "/home/fynn/projects/LovelyLittleLibary/3D/VEMD5080X01.wrl"
+		(offset
+			(xyz -0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 270)
+		)
+	)
+)

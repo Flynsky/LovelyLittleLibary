@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "da8b9e6b-8cf5-487b-b8c0-9cd56c42665b")
+		(uuid "62089dc3-555a-4785-911c-901701971e7f")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 9 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "6f75bd20-9f62-4135-a6bc-6e75f139dbdb")
+		(uuid "be0faa61-4754-4e70-aff8-dfc95a7f9a96")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9bfdb61d-606c-4b1b-8a20-43e2e6640540")
+		(uuid "7e52e4fe-05eb-425b-8fa5-4ecd049da03b")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "715d7124-8ca8-4d78-94ef-2ae1c839faf4")
+		(uuid "d61eb8cf-1b31-4222-b199-312fefdd0dbc")
 		(effects
 			(font
 				(size 1 1)
@@ -1231,13 +1231,13 @@
 			"AADQD0RGAAAAgD9cfX09y7IX0HCQwoxpAAAAAOgHehkBAAAAoB+IjAAAAADQD0RGAAAAAOjH/wNT"
 			"2yWbcBD6wAAAAABJRU5ErkJggg=="
 		)
-		(uuid "26e13565-1886-4588-8318-7e076f004464")
+		(uuid "3c2926ad-112f-453c-8747-47d2adbbb61d")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 1 9.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "07273051-42f1-4456-b19a-ad7b63d4f8fc")
+		(uuid "5f5c19e1-400b-43ed-92fc-20d1437533ee")
 		(effects
 			(font
 				(size 1 1)
@@ -1250,28 +1250,39 @@
 		(size 1.2 0.85)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "90a028e6-4a8a-4a92-9a94-0d25dcc3b83b")
+		(uuid "85578036-93c0-42b4-bd25-ecabf16c2b0b")
 	)
 	(pad "2" smd roundrect
 		(at 2.825 2.05)
 		(size 1.2 0.85)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "b351de2d-c19c-4089-b3e8-af0c6edaa319")
+		(uuid "82794d8e-8321-4744-8ee7-abe860b74dcb")
 	)
 	(pad "3" smd roundrect
 		(at 0 2.05)
 		(size 1.2 0.85)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "45e537f6-2b09-40a9-8eb2-43dd6318d2b0")
+		(uuid "e2a60c85-7db1-4785-89ca-470e79ea398a")
 	)
 	(pad "3" smd roundrect
 		(at 2.825 0)
 		(size 1.2 0.85)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "5f21dda8-6907-4d21-bc12-d3d81f96a840")
+		(uuid "efacae0a-0e96-4161-bd39-2c3b321af056")
 	)
 	(embedded_fonts no)
+	(model "/home/fynn/projects/LovelyLittleLibary/3D/CRYSTAL-SMD_4P-L2.5-W2.0-BL.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
